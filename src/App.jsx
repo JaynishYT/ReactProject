@@ -2,13 +2,12 @@ import { BrowserRouter, Routes, Route } from "react-router-dom"
 
 import ProtectedRoute from "./components/ProtectedRoute"
 
-import Register from "./Pages/Register"
-import Login from "./Pages/Login"
-import Dashboard from "./Pages/Dashboard"
-import Products from "./Pages/Products"
-import Cart from "./Pages/Cart"
-import Profile from "./Pages/Profile"
-
+import Register from "./pages/Register"
+import Login from "./pages/Login"
+import Dashboard from "./pages/Dashboard"
+import Products from "./pages/Products"
+import Cart from "./pages/Cart"
+import Profile from "./pages/Profile"
 function App(){
 
   return(
